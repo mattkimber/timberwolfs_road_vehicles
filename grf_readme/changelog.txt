@@ -1,3 +1,8 @@
+v3.4.4
+------
+
+Add Man Lion's Coach
+
 v3.4.3
 ------
 
